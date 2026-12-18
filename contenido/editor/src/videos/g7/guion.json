@@ -1,0 +1,54 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Si vivís en México, Colombia, Perú, Chile o Ecuador, mirá esto antes que alguien de tu ciudad.",
+   "decir": "Si vivís en México, Colombia, Perú, Chile o Ecuador, mirá esto antes que alguien de tu ciudad."
+  },
+  {
+   "mostrar": "Con esta tarjeta, los clientes de un negocio le dejan la reseña en Google con solo acercar el celular.",
+   "decir": "Con esta tarjeta, los clientes de un negocio le dejan la reseña en Google con solo acercar el celular."
+  },
+  {
+   "mostrar": "En Argentina ya la vendo en restaurantes, farmacias, veterinarias y tiendas de ropa.",
+   "decir": "En Argentina ya la vendo en restaurantes, farmacias, veterinarias y tiendas de ropa."
+  },
+  {
+   "mostrar": "Y desde que subí un video, me escribe gente de toda Latinoamérica pidiéndolas.",
+   "decir": "Y desde que subí un video, me escribe gente de toda Latinoamérica pidiéndolas."
+  },
+  {
+   "mostrar": "Mi guía ya la compraron desde México, Perú, Colombia y Estados Unidos.",
+   "decir": "Mi guía ya la compraron desde México, Perú, Colombia y Estados Unidos."
+  },
+  {
+   "mostrar": "Gente que se dio cuenta de lo mismo que vos. En su país, esto todavía no explotó.",
+   "decir": "Gente que se dio cuenta de lo mismo que vos. En su país, esto todavía no explotó."
+  },
+  {
+   "mostrar": "Por 27 dólares te enseño a fabricarlas y a venderlas, y con la primera que vendas ya la pagaste.",
+   "decir": "Por veintisiete dólares te enseño a fabricarlas y a venderlas, y con la primera que vendas ya la pagaste."
+  },
+  {
+   "mostrar": "Trae 10 QR de regalo. Que no te gane nadie de tu ciudad, tocá el botón de acá abajo.",
+   "decir": "Trae diez QR de regalo. Que no te gane nadie de tu ciudad, tocá el botón de acá abajo."
+  }
+ ]
+}

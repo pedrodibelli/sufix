@@ -1,0 +1,22 @@
+{
+ "igual": [
+  ["NFC", "ene efe ce"],
+  ["PVC", "pe ve ce"],
+  ["50", "cincuenta"],
+  ["87", "ochenta y siete"]
+ ],
+ "notas": [
+  {"mostrar": "vi esto en un TikTok y me voló la cabeza.", "decir": "Vi esto en un TikTok y me voló la cabeza."},
+  {"mostrar": "apoyás el celular y te abre la reseña de Google.", "decir": "Apoyás el celular y te abre la reseña de Google."},
+  {"mostrar": "quise comprarlas, y traerlas salía carísimo.", "decir": "Quise comprarlas, y traerlas salía carísimo."},
+  {"mostrar": "así que las diseñé yo.", "decir": "Así que las diseñé yo."},
+  {"mostrar": "busqué un proveedor para cada parte.", "decir": "Busqué un proveedor para cada parte."},
+  {"mostrar": "la imprenta me las da impresas y cortadas en PVC.", "decir": "La imprenta me las da impresas y cortadas en pe ve ce."},
+  {"mostrar": "yo les pego el chip, las grabo y las pruebo una por una.", "decir": "Yo les pego el chip, las grabo y las pruebo una por una."},
+  {"mostrar": "todo en mi escritorio.", "decir": "Todo en mi escritorio."},
+  {"mostrar": "ya van más de 50 vendidas.", "decir": "Ya van más de cincuenta vendidas."},
+  {"mostrar": "y a cada local le vuelvo a medir las reseñas.", "decir": "Y a cada local le vuelvo a medir las reseñas."},
+  {"mostrar": "este bodegón sumó 87 en un mes.", "decir": "Este bodegón sumó ochenta y siete en un mes."},
+  {"mostrar": "Comentá NFC y te cuento cómo.", "decir": "Comentá ene efe ce y te cuento cómo."}
+ ]
+}

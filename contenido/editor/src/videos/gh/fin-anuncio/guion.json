@@ -1,0 +1,42 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "80",
+   "ochenta"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "100",
+   "cien"
+  ],
+  [
+   "200",
+   "doscientos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Si los vendés, son otros 200 dólares.",
+   "decir": "Si los vendés, son otros doscientos dólares."
+  },
+  {
+   "mostrar": "Tocá el botón de acá abajo.",
+   "decir": "Tocá el botón de acá abajo."
+  }
+ ]
+}

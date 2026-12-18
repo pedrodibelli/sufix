@@ -1,0 +1,17 @@
+{
+ "igual": [
+  ["3", "tres"],
+  ["47", "cuarenta y siete"],
+  ["100", "cien"],
+  ["45", "cuarenta y cinco"]
+ ],
+ "notas": [
+  {"mostrar": "Día 3 de 47. Y hoy te cuento cómo salí a vender por mi zona.", "decir": "Día tres de cuarenta y siete. Y hoy te cuento cómo salí a vender por mi zona."},
+  {"mostrar": "Entré a restaurantes, farmacias, pizzerías, cafés.", "decir": "Entré a restaurantes, farmacias, pizzerías, cafés."},
+  {"mostrar": "A cada dueño le mostraba lo mismo. Tu cliente apoya el celular, y te deja una reseña en Google.", "decir": "A cada dueño le mostraba lo mismo. Tu cliente apoya el celular, y te deja una reseña en Google."},
+  {"mostrar": "Y antes de irme, anotaba cuántas reseñas tenía. Para volver al mes, y mostrarle cuántas sumó.", "decir": "Y antes de irme, anotaba cuántas reseñas tenía. Para volver al mes, y mostrarle cuántas sumó."},
+  {"mostrar": "Así, en menos de dos meses, vendí casi 100.", "decir": "Así, en menos de dos meses, vendí casi cien."},
+  {"mostrar": "Pero caminando llego hasta donde me dan las piernas. Mañana te cuento cómo empecé a vender sin salir de mi cuarto.", "decir": "Pero caminando llego hasta donde me dan las piernas. Mañana te cuento cómo empecé a vender sin salir de mi cuarto."},
+  {"mostrar": "Me quedan 45 días. ¿Llego o no llego?", "decir": "Me quedan cuarenta y cinco días. ¿Llego o no llego?"}
+ ]
+}

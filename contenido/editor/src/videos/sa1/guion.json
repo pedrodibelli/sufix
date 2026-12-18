@@ -1,0 +1,14 @@
+{
+ "igual": [["NFC", "NFC"]],
+ "notas": [
+  {"mostrar": "Si abriera un restaurante, tendría esto en cada mesa.", "decir": "Si abriera un restaurante, tendría esto en cada mesa."},
+  {"mostrar": "¿Por qué? Porque hoy casi nadie elige dónde comer sin mirar antes las reseñas en Google.", "decir": "¿Por qué? Porque hoy casi nadie elige dónde comer sin mirar antes las reseñas en Google."},
+  {"mostrar": "Y el cliente que comió riquísimo te dice que te la deja. Pero sale por la puerta y se olvida.", "decir": "Y el cliente que comió riquísimo te dice que te la deja. Pero sale por la puerta y se olvida."},
+  {"mostrar": "El que nunca se olvida es el que se fue enojado.", "decir": "El que nunca se olvida es el que se fue enojado."},
+  {"mostrar": "Y esa estrella es lo primero que ve el próximo que te busca. La lee, y se va al de al lado.", "decir": "Y esa estrella es lo primero que ve el próximo que te busca. La lee, y se va al de al lado."},
+  {"mostrar": "Con esto en la mesa, apoya el celular y ya está en la reseña. Cinco segundos, antes de pedir la cuenta.", "decir": "Con esto en la mesa, apoya el celular y ya está en la reseña. Cinco segundos, antes de pedir la cuenta."},
+  {"mostrar": "Así, los que se van contentos también la dejan. Mesa por mesa, todos los días. Las buenas tapan a la mala. Entonces, el próximo que busca dónde comer, me encuentra a mí.", "decir": "Así, los que se van contentos también la dejan. Mesa por mesa, todos los días. Las buenas tapan a la mala. Entonces, el próximo que busca dónde comer, me encuentra a mí."},
+  {"mostrar": "Yo no tengo un restaurante. Pero estas tarjetas las fabrico yo.", "decir": "Yo no tengo un restaurante. Pero estas tarjetas las fabrico yo."},
+  {"mostrar": "Comentá NFC y te cuento todo.", "decir": "Comentá NFC y te cuento todo."}
+ ]
+}

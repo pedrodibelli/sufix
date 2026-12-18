@@ -1,0 +1,82 @@
+{
+ "igual": [
+  [
+   "5",
+   "cinco"
+  ],
+  [
+   "8",
+   "ocho"
+  ],
+  [
+   "4,6",
+   "cuatro coma seis"
+  ],
+  [
+   "600",
+   "seiscientas"
+  ],
+  [
+   "NFC",
+   "ene efe ce"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "¿a cuál entrarías?",
+   "decir": "¿A cuál entrarías?"
+  },
+  {
+   "mostrar": "a una peluquería con 5 estrellas y 8 reseñas,",
+   "decir": "¿A una peluquería con cinco estrellas y ocho reseñas,"
+  },
+  {
+   "mostrar": "o a una con 4,6 y 600 reseñas.",
+   "decir": "o a una con cuatro coma seis y seiscientas reseñas?"
+  },
+  {
+   "mostrar": "yo, a la segunda.",
+   "decir": "Yo, a la segunda."
+  },
+  {
+   "mostrar": "porque un 5 con 8 reseñas puede ser cualquiera.",
+   "decir": "Porque un cinco con ocho reseñas puede ser cualquiera."
+  },
+  {
+   "mostrar": "la mamá, los amigos, el dueño.",
+   "decir": "La mamá, los amigos, el dueño."
+  },
+  {
+   "mostrar": "600 reseñas no las inventás.",
+   "decir": "Seiscientas reseñas no las inventás."
+  },
+  {
+   "mostrar": "y Google también la pone más arriba.",
+   "decir": "Y Google también la pone más arriba."
+  },
+  {
+   "mostrar": "entonces no alcanza con ser bueno.",
+   "decir": "Entonces no alcanza con ser bueno."
+  },
+  {
+   "mostrar": "necesitás que muchos lo digan.",
+   "decir": "Necesitás que muchos lo digan."
+  },
+  {
+   "mostrar": "y la forma más fácil es esta.",
+   "decir": "Y la forma más fácil es esta."
+  },
+  {
+   "mostrar": "tus clientes apoyan el celular",
+   "decir": "Tus clientes apoyan el celular"
+  },
+  {
+   "mostrar": "y ya les abre la reseña de tu local.",
+   "decir": "y ya les abre la reseña de tu local."
+  },
+  {
+   "mostrar": "Comentá NFC y te paso los precios.",
+   "decir": "Comentá ene efe ce y te paso los precios."
+  }
+ ]
+}

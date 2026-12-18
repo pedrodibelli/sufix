@@ -1,0 +1,14 @@
+{
+ "igual": [["QR", "QR"], ["7", "siete"], ["25", "veinticinco"], ["30", "treinta"], ["700", "setecientos"], ["27", "veintisiete"], ["10", "diez"], ["200", "doscientos"]],
+ "notas": [
+  {"mostrar": "Si tuviera que empezar un negocio de cero, vendería esto.", "decir": "Si tuviera que empezar un negocio de cero, vendería esto."},
+  {"mostrar": "¿Por qué? Porque la necesita cualquier negocio. El restaurante, la barbería, y todos los que viven de sus reseñas en Google.", "decir": "¿Por qué? Porque la necesita cualquier negocio. El restaurante, la barbería, y todos los que viven de sus reseñas en Google."},
+  {"mostrar": "El cliente apoya el celular y deja la reseña en segundos. Por eso los dueños la quieren.", "decir": "El cliente apoya el celular y deja la reseña en segundos. Por eso los dueños la quieren."},
+  {"mostrar": "Hacer una te cuesta menos de 7 dólares, y en tu país se vende a 25 o 30.", "decir": "Hacer una te cuesta menos de siete dólares, y en tu país se vende a veinticinco o treinta."},
+  {"mostrar": "Yo en mi primer mes en Argentina hice más de 700 dólares. Y en tu país casi nadie las vende todavía.", "decir": "Yo en mi primer mes en Argentina hice más de setecientos dólares. Y en tu país casi nadie las vende todavía."},
+  {"mostrar": "Te enseño a fabricarlas y a venderlas paso a paso, de cero.", "decir": "Te enseño a fabricarlas y a venderlas paso a paso, de cero."},
+  {"mostrar": "Cuesta 27 dólares, y encima trae 10 QR de regalo.", "decir": "Cuesta veintisiete dólares, y encima trae diez QR de regalo."},
+  {"mostrar": "Si los vendés, son otros 200 dólares.", "decir": "Si los vendés, son otros doscientos dólares."},
+  {"mostrar": "Comentá GUÍA y te paso el link.", "decir": "Comentá guía y te paso el link."}
+ ]
+}

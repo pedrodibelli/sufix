@@ -1,0 +1,78 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "80",
+   "ochenta"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "100",
+   "cien"
+  ],
+  [
+   "200",
+   "doscientos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Mirá. Le cambio el link a esta tarjeta sin tocarla.",
+   "decir": "Mirá. Le cambio el link a esta tarjeta sin tocarla."
+  },
+  {
+   "mostrar": "Escaneo el QR, y me lleva a este restaurante.",
+   "decir": "Escaneo el QR, y me lleva a este restaurante."
+  },
+  {
+   "mostrar": "Ahora lo cambio desde mi panel por otro.",
+   "decir": "Ahora lo cambio desde mi panel por otro."
+  },
+  {
+   "mostrar": "Escaneo de nuevo, y ya me lleva al otro.",
+   "decir": "Escaneo de nuevo, y ya me lleva al otro."
+  },
+  {
+   "mostrar": "Y si apoyo el celu, también.",
+   "decir": "Y si apoyo el celu, también."
+  },
+  {
+   "mostrar": "Por esto los negocios me las compran. Si mañana cambian el link, la tarjeta les sigue sirviendo.",
+   "decir": "Por esto los negocios me las compran. Si mañana cambian el link, la tarjeta les sigue sirviendo."
+  },
+  {
+   "mostrar": "Y esto lo podés vender vos en tu ciudad, porque en tu país casi nadie lo tiene.",
+   "decir": "Y esto lo podés vender vos en tu ciudad, porque en tu país casi nadie lo tiene."
+  },
+  {
+   "mostrar": "En mi guía te enseño a fabricarlas y a venderlas, de cero.",
+   "decir": "En mi guía te enseño a fabricarlas y a venderlas, de cero."
+  },
+  {
+   "mostrar": "Cuesta 27 dólares, y encima trae 10 QR con este sistema de regalo.",
+   "decir": "Cuesta veintisiete dólares, y encima trae diez QR con este sistema de regalo."
+  },
+  {
+   "mostrar": "Si los vendés, son otros 200 dólares.",
+   "decir": "Si los vendés, son otros doscientos dólares."
+  },
+  {
+   "mostrar": "Comentá GUÍA y te paso el link.",
+   "decir": "Comentá guía y te paso el link."
+  }
+ ]
+}

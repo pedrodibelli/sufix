@@ -1,0 +1,17 @@
+{
+ "igual": [["NFC", "NFC"], ["QR", "QR"]],
+ "notas": [
+  {
+   "mostrar": "¿Quién me mandó a mostrar cómo los armaba, la concha de mi hermana?",
+   "decir": "¿Quién me mandó a mostrar cómo los armaba, la concha de mi hermana?"
+  },
+  {
+   "mostrar": "Ya no me da la vida para contestarle a todos, boludo.",
+   "decir": "Ya no me da la vida para contestarle a todos, boludo."
+  },
+  {
+   "mostrar": "Así que escribí una guía, para que cualquiera pueda hacer las suyas desde cero, en cualquier país en el que esté.",
+   "decir": "Así que escribí una guía, para que cualquiera pueda hacer las suyas desde cero, en cualquier país en el que esté."
+  }
+ ]
+}

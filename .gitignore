@@ -17,3 +17,14 @@ opencode.json
 
 # Archivos de trabajo temporales de sesiones de Claude Code
 tmp-*
+
+# Videos (contenido/): lo pesado queda solo en cada compu (los paquetes ya salen por node_modules y la clave por .env*)
+contenido/material/
+contenido/Videos/
+contenido/editor/whisper.cpp/
+contenido/editor/chatterbox/
+contenido/editor/out/
+contenido/editor/public/crudos/
+contenido/editor/public/**/*.mp4
+contenido/editor/public/**/*.mov
+contenido/editor/public/**/*.MOV

@@ -1,0 +1,78 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "ene efe ce"
+  ],
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "700",
+   "setecientas"
+  ],
+  [
+   "553",
+   "quinientas cincuenta y tres"
+  ],
+  [
+   "640",
+   "seiscientas cuarenta"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "7",
+   "siete"
+  ],
+  [
+   "25",
+   "veinticinco"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "100",
+   "cien"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Más de 700 personas me pidieron estas tarjetas en un solo video.",
+   "decir": "Más de setecientas personas me pidieron estas tarjetas en un solo video."
+  },
+  {
+   "mostrar": "Son tarjetas NFC para reseñas de Google, y se están viendo en todos lados.",
+   "decir": "Son tarjetas NFC para reseñas de Google, y se están viendo en todos lados."
+  },
+  {
+   "mostrar": "En Estados Unidos hay más de 100 anuncios vendiéndolas, y recién están llegando a México, Perú, Chile, Colombia y España.",
+   "decir": "En Estados Unidos hay más de cien anuncios vendiéndolas, y recién están llegando a México, Perú, Chile, Colombia y España."
+  },
+  {
+   "mostrar": "En tu ciudad todavía casi nadie las vende, y el que sale primero se queda con su zona.",
+   "decir": "En tu ciudad todavía casi nadie las vende, y el que sale primero se queda con su zona."
+  },
+  {
+   "mostrar": "Yo las fabrico en Argentina, pero mandarlas no conviene, porque el envío sale más caro que la tarjeta.",
+   "decir": "Yo las fabrico en Argentina, pero mandarlas no conviene, porque el envío sale más caro que la tarjeta."
+  },
+  {
+   "mostrar": "Así que armé una guía para que las hagas vos, en tu ciudad, como las hago yo.",
+   "decir": "Así que armé una guía para que las hagas vos, en tu ciudad, como las hago yo."
+  },
+  {
+   "mostrar": "Con 10 QR de mi sistema de regalo para arrancar. Tocá el botón de acá abajo.",
+   "decir": "Con diez QR de mi sistema de regalo para arrancar. Tocá el botón de acá abajo."
+  }
+ ]
+}

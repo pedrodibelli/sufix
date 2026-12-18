@@ -1,0 +1,19 @@
+{
+ "igual": [["NFC", "NFC"], ["QR", "QR"], ["3", "tres"], ["6", "seis"], ["10", "diez"], ["64", "sesenta y cuatro"], ["4", "cuatro"], ["133", "ciento treinta y tres"], ["27", "veintisiete"]],
+ "notas": [
+  {"mostrar": "Esto es todo lo que te llevás comprando mi guía.", "decir": "Esto es todo lo que te llevás comprando mi guía."},
+  {"mostrar": "Primero, 3 guías en una.", "decir": "Primero, tres guías en una."},
+  {"mostrar": "Un stand para el mostrador, una tarjeta que se pega en cualquier lado, y la más elegante, en acrílico.", "decir": "Un stand para el mostrador, una tarjeta que se pega en cualquier lado, y la más elegante, en acrílico."},
+  {"mostrar": "Cada una paso a paso, sin máquinas, sin local y sin saber de tecnología.", "decir": "Cada una paso a paso, sin máquinas, sin local y sin saber de tecnología."},
+  {"mostrar": "Y además, 6 regalos.", "decir": "Y además, seis regalos."},
+  {"mostrar": "10 QR de mi sistema, listos para imprimir.", "decir": "Diez QR de mi sistema, listos para imprimir."},
+  {"mostrar": "Tu panel, con todos tus clientes en el celular.", "decir": "Tu panel, con todos tus clientes en el celular."},
+  {"mostrar": "Las estadísticas de cada tarjeta, cuántas veces la usaron y cuántas reseñas sumó.", "decir": "Las estadísticas de cada tarjeta, cuántas veces la usaron y cuántas reseñas sumó."},
+  {"mostrar": "La activación desde el celular, sin programas.", "decir": "La activación desde el celular, sin programas."},
+  {"mostrar": "64 diseños, en 4 idiomas y 6 colores.", "decir": "Sesenta y cuatro diseños, en cuatro idiomas y seis colores."},
+  {"mostrar": "Y el mensaje de cada mes para el dueño, que es de donde salen las recompras.", "decir": "Y el mensaje de cada mes para el dueño, que es de donde salen las recompras."},
+  {"mostrar": "Todo junto vale 133 dólares.", "decir": "Todo junto vale ciento treinta y tres dólares."},
+  {"mostrar": "Te lo llevás por 27.", "decir": "Te lo llevás por veintisiete."},
+  {"mostrar": "Tocá el botón de acá abajo.", "decir": "Tocá el botón de acá abajo."}
+ ]
+}

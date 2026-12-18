@@ -1,0 +1,45 @@
+{
+ "igual": [
+  ["NFC", "NFC"],
+  ["QR", "QR"],
+  ["7", "siete"],
+  ["25", "veinticinco"],
+  ["30", "treinta"],
+  ["27", "veintisiete"],
+  ["10", "diez"]
+ ],
+ "notas": [
+  {
+   "mostrar": "Tenés que empezar a venderle estas tarjetas a los negocios de tu zona.",
+   "decir": "Tenés que empezar a venderle estas tarjetas a los negocios de tu zona."
+  },
+  {
+   "mostrar": "Es una tarjeta NFC. El cliente acerca el celular y le deja la reseña en Google al negocio, en segundos.",
+   "decir": "Es una tarjeta NFC. El cliente acerca el celular y le deja la reseña en Google al negocio, en segundos."
+  },
+  {
+   "mostrar": "Hacerla te cuesta menos de 7 dólares, y se vende a 25 o 30.",
+   "decir": "Hacerla te cuesta menos de siete dólares, y se vende a veinticinco o treinta."
+  },
+  {
+   "mostrar": "Y le sirve a cualquier negocio que atiende gente. La peluquería, el restaurante, la farmacia, el gimnasio, el taller, la veterinaria.",
+   "decir": "Y le sirve a cualquier negocio que atiende gente. La peluquería, el restaurante, la farmacia, el gimnasio, el taller, la veterinaria."
+  },
+  {
+   "mostrar": "Todos necesitan reseñas. No tenés que elegir un rubro, y no tenés límite de clientes.",
+   "decir": "Todos necesitan reseñas. No tenés que elegir un rubro, y no tenés límite de clientes."
+  },
+  {
+   "mostrar": "Pensá en los negocios de tu cuadra. Si ninguno la tiene, la zona es tuya.",
+   "decir": "Pensá en los negocios de tu cuadra. Si ninguno la tiene, la zona es tuya."
+  },
+  {
+   "mostrar": "Por 27 dólares te enseño a fabricarlas y a venderlas, de cero.",
+   "decir": "Por veintisiete dólares te enseño a fabricarlas y a venderlas, de cero."
+  },
+  {
+   "mostrar": "Con la primera que vendas ya la pagaste. Trae 10 QR de regalo. Tocá el botón de acá abajo.",
+   "decir": "Con la primera que vendas ya la pagaste. Trae diez QR de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}

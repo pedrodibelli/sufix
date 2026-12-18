@@ -1,0 +1,12 @@
+{
+ "igual": [["QR", "QR"], ["3", "tres"], ["6", "seis"], ["21", "veintiún"], ["7", "siete"], ["25", "veinticinco"], ["27", "veintisiete"], ["10", "diez"]],
+ "notas": [
+  {"mostrar": "¿Viste mi video y no compraste la guía?", "decir": "¿Viste mi video y no compraste la guía?"},
+  {"mostrar": "Te contesto las 3 preguntas que me hacen todos.", "decir": "Te contesto las tres preguntas que me hacen todos."},
+  {"mostrar": "¿Funciona en mi país? Ya la compraron 21 personas en 6 países.", "decir": "¿Funciona en mi país? Ya la compraron veintiún personas en seis países."},
+  {"mostrar": "¿Necesito saber de tecnología? No, todo se hace desde el celular.", "decir": "¿Necesito saber de tecnología? No, todo se hace desde el celular."},
+  {"mostrar": "¿Cuánto pongo? Cada tarjeta te cuesta hasta 7 dólares y la vendés a 25.", "decir": "¿Cuánto pongo? Cada tarjeta te cuesta hasta siete dólares, y la vendés a veinticinco."},
+  {"mostrar": "Y lo hacés sin dejar tu trabajo. Yo lo hago mientras estudio.", "decir": "Y lo hacés sin dejar tu trabajo. Yo lo hago mientras estudio."},
+  {"mostrar": "La guía son 27 dólares, con 10 QR de mi sistema de regalo.", "decir": "La guía son veintisiete dólares, con diez QR de mi sistema de regalo."}
+ ]
+}

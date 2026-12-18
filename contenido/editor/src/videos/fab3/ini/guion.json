@@ -1,0 +1,9 @@
+{
+ "igual": [["NFC", "NFC"], ["QR", "QR"], ["3", "tres"]],
+ "notas": [
+  {"mostrar": "Día 3 fabricando mis propias tarjetas NFC, y ahora tengo un problema.", "decir": "Día tres fabricando mis propias tarjetas NFC, y ahora tengo un problema."},
+  {"mostrar": "Desde que subí los dos primeros, me escriben todos los días.", "decir": "Desde que subí los dos primeros, me escriben todos los días."},
+  {"mostrar": "¿Cómo las hacés? ¿De dónde sacás los chips? ¿Me enseñás?", "decir": "¿Cómo las hacés? ¿De dónde sacás los chips? ¿Me enseñás?"},
+  {"mostrar": "¿Quién me mandó a mostrar cómo las armaba?", "decir": "¿Quién me mandó a mostrar cómo las armaba?"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "igual": [["sufix.com.ar", "Sufix punto com punto ar"]],
+  "notas": [
+    {"mostrar": "Así buscás un plomero vos.", "decir": "Así buscás un plomero vos."},
+    {"mostrar": "Y así lo busco yo.", "decir": "Y así lo busco yo."},
+    {"mostrar": "Vos preguntás en el grupo del edificio.", "decir": "Vos preguntás en el grupo del edificio."},
+    {"mostrar": "Te pasan el número del cuñado de alguien.", "decir": "Te pasan el número del cuñado de alguien."},
+    {"mostrar": "Y rezás para que venga.", "decir": "Y rezás para que venga."},
+    {"mostrar": "Yo entro a Sufix.", "decir": "Yo entro a Sufix."},
+    {"mostrar": "Elijo plomería y mi zona.", "decir": "Elijo plomería y mi zona."},
+    {"mostrar": "Veo las estrellas que tiene en Google.", "decir": "Veo las estrellas que tiene en Google."},
+    {"mostrar": "Y le escribo directo por WhatsApp.", "decir": "Y le escribo directo por WhatsApp."},
+    {"mostrar": "Y es gratis. sufix.com.ar", "decir": "Y es gratis. Sufix punto com punto ar."}
+  ]
+}

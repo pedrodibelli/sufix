@@ -1,0 +1,70 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "80",
+   "ochenta"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "100",
+   "cien"
+  ],
+  [
+   "200",
+   "doscientos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Tres cosas que aprendí vendiendo más de 100 tarjetas NFC.",
+   "decir": "Tres cosas que aprendí vendiendo más de cien tarjetas NFC."
+  },
+  {
+   "mostrar": "Uno. No todos los chips sirven. Con uno malo, tenés que apoyar el celu en el punto justo, y el cliente se cansa.",
+   "decir": "Uno. No todos los chips sirven. Con uno malo, tenés que apoyar el celu en el punto justo, y el cliente se cansa."
+  },
+  {
+   "mostrar": "Con uno bueno, la lee sin tocarla.",
+   "decir": "Con uno bueno, la lee sin tocarla."
+  },
+  {
+   "mostrar": "Dos. Ponele también un QR. Hay celulares sin NFC, y así nadie se queda afuera.",
+   "decir": "Dos. Ponele también un QR. Hay celulares sin NFC, y así nadie se queda afuera."
+  },
+  {
+   "mostrar": "Tres. Que el QR se pueda cambiar. Si el negocio cambia el link, no reimprimís nada.",
+   "decir": "Tres. Que el QR se pueda cambiar. Si el negocio cambia el link, no reimprimís nada."
+  },
+  {
+   "mostrar": "Todo eso, y cómo venderlas, está en mi guía.",
+   "decir": "Todo eso, y cómo venderlas, está en mi guía."
+  },
+  {
+   "mostrar": "Cuesta 27 dólares, y encima trae 10 QR con mi sistema de regalo.",
+   "decir": "Cuesta veintisiete dólares, y encima trae diez QR con mi sistema de regalo."
+  },
+  {
+   "mostrar": "Si los vendés, son otros 200 dólares.",
+   "decir": "Si los vendés, son otros doscientos dólares."
+  },
+  {
+   "mostrar": "Tocá el botón de acá abajo.",
+   "decir": "Tocá el botón de acá abajo."
+  }
+ ]
+}

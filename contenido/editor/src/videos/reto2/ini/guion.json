@@ -1,0 +1,8 @@
+{
+ "igual": [["2", "dos"], ["47", "cuarenta y siete"], ["3.000", "tres mil"]],
+ "notas": [
+  {"mostrar": "Tengo que ganar 3.000 dólares antes de enero. Si no, mi papá me manda a trabajar.", "decir": "Tengo que ganar tres mil dólares antes de enero. Si no, mi papá me manda a trabajar."},
+  {"mostrar": "Día 2 de 47. Y hoy te cuento cómo pienso hacerlo.", "decir": "Día dos de cuarenta y siete. Y hoy te cuento cómo pienso hacerlo."},
+  {"mostrar": "No voy a hacer trading. Tampoco dropshipping.", "decir": "No voy a hacer trading. Tampoco dropshipping."}
+ ]
+}

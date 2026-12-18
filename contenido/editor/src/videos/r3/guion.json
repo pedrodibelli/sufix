@@ -1,0 +1,62 @@
+{
+ "igual": [
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "20.000",
+   "veinte mil"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "50",
+   "cincuenta"
+  ],
+  [
+   "coloznfc.com/revender",
+   "Coloz NFC punto com, barra revender"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Si vas a revender tarjetas NFC para reseñas, mirá esto antes de comprar.",
+   "decir": "Si vas a revender tarjetas NFC para reseñas, mirá esto antes de comprar."
+  },
+  {
+   "mostrar": "La mayoría vende una tarjeta con el link grabado. El dueño la pone, y nunca sabe si le sirvió.",
+   "decir": "La mayoría vende una tarjeta con el link grabado. El dueño la pone, y nunca sabe si le sirvió."
+  },
+  {
+   "mostrar": "Y si quiere que lleve a otro lado, hay que reprogramarla, y cualquiera con un celular se la puede cambiar.",
+   "decir": "Y si quiere que lleve a otro lado, hay que reprogramarla, y cualquiera con un celular se la puede cambiar."
+  },
+  {
+   "mostrar": "Las mías tienen chip y QR, con contraseña, y pasan por mi sistema.",
+   "decir": "Las mías tienen chip y QR, con contraseña, y pasan por mi sistema."
+  },
+  {
+   "mostrar": "Desde el panel le cambiás a dónde lleva en dos segundos, sin tocar la placa, y te mide cuántas reseñas suma el local.",
+   "decir": "Desde el panel le cambiás a dónde lleva en dos segundos, sin tocar la placa, y te mide cuántas reseñas suma el local."
+  },
+  {
+   "mostrar": "A un bodegón le sumó 87 en un mes. Con ese número, venderle al de al lado es mucho más fácil.",
+   "decir": "A un bodegón le sumó ochenta y siete en un mes. Con ese número, venderle al de al lado es mucho más fácil."
+  },
+  {
+   "mostrar": "Y vos le sacás hasta 20.000 pesos de margen a cada una.",
+   "decir": "Y vos le sacás hasta veinte mil pesos de margen a cada una."
+  },
+  {
+   "mostrar": "Mirá los precios mayoristas en coloznfc.com/revender, tocando el botón de acá abajo. Valen hasta el 30 de noviembre.",
+   "decir": "Mirá los precios mayoristas en Coloz NFC punto com, barra revender, tocando el botón de acá abajo. Valen hasta el treinta de noviembre."
+  }
+ ]
+}

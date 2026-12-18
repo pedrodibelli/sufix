@@ -1,0 +1,82 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "7",
+   "siete"
+  ],
+  [
+   "25",
+   "veinticinco"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "20",
+   "veinte"
+  ],
+  [
+   "40",
+   "cuarenta"
+  ],
+  [
+   "800",
+   "ochocientos"
+  ],
+  [
+   "700",
+   "setecientos"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "¿Cuánto se gana vendiendo estas tarjetas? Te hago la cuenta con mis números.",
+   "decir": "¿Cuánto se gana vendiendo estas tarjetas? Te hago la cuenta con mis números."
+  },
+  {
+   "mostrar": "Hacer una te cuesta menos de 7 dólares, y en tu país se vende a 25 o 30.",
+   "decir": "Hacer una te cuesta menos de siete dólares, y en tu país se vende a veinticinco o treinta."
+  },
+  {
+   "mostrar": "Te quedan unos 20 dólares por tarjeta, y cada negocio te compra casi dos.",
+   "decir": "Te quedan unos veinte dólares por tarjeta, y cada negocio te compra casi dos."
+  },
+  {
+   "mostrar": "Si cerrás un solo negocio por día, son 40 dólares por día y unos 800 al mes.",
+   "decir": "Si cerrás un solo negocio por día, son cuarenta dólares por día y unos ochocientos al mes."
+  },
+  {
+   "mostrar": "Yo en mi primer mes en Argentina hice más de 700, así que la cuenta da.",
+   "decir": "Yo en mi primer mes en Argentina hice más de setecientos, así que la cuenta da."
+  },
+  {
+   "mostrar": "Y en tu ciudad hay miles de negocios que todavía no la tienen.",
+   "decir": "Y en tu ciudad hay miles de negocios que todavía no la tienen."
+  },
+  {
+   "mostrar": "Por 27 dólares te enseño a fabricarlas y a venderlas, de cero.",
+   "decir": "Por veintisiete dólares te enseño a fabricarlas y a venderlas, de cero."
+  },
+  {
+   "mostrar": "Con la primera que vendas ya la pagaste. Trae 10 QR de regalo. Tocá el botón de acá abajo.",
+   "decir": "Con la primera que vendas ya la pagaste. Trae diez QR de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}

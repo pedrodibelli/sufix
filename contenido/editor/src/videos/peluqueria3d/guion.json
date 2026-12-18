@@ -1,0 +1,118 @@
+{
+ "igual": [
+  [
+   "17",
+   "diecisiete"
+  ],
+  [
+   "700",
+   "setecientas"
+  ],
+  [
+   "NFC",
+   "ene efe ce"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "imaginate dos peluquerías en la misma cuadra.",
+   "decir": "Imaginate dos peluquerías en la misma cuadra."
+  },
+  {
+   "mostrar": "adivinen cuál tiene más clientes.",
+   "decir": "Adivinen cuál tiene más clientes."
+  },
+  {
+   "mostrar": "la primera, cortes perfectos y color de salón.",
+   "decir": "La primera, cortes perfectos y color de salón."
+  },
+  {
+   "mostrar": "impecable, espectacular",
+   "decir": "Impecable, espectacular,"
+  },
+  {
+   "mostrar": "y solo 17 reseñas en Google.",
+   "decir": "y solo diecisiete reseñas en Google."
+  },
+  {
+   "mostrar": "y la segunda, cortes normales",
+   "decir": "Y la segunda, cortes normales"
+  },
+  {
+   "mostrar": "y 700 reseñas.",
+   "decir": "y setecientas reseñas."
+  },
+  {
+   "mostrar": "llega alguien que no es del barrio.",
+   "decir": "Llega alguien que no es del barrio."
+  },
+  {
+   "mostrar": "busca peluquería en Google.",
+   "decir": "Busca peluquería en Google."
+  },
+  {
+   "mostrar": "¿cuál le aparece primero?",
+   "decir": "¿Cuál le aparece primero?"
+  },
+  {
+   "mostrar": "¿cuál le da más confianza?",
+   "decir": "¿Cuál le da más confianza?"
+  },
+  {
+   "mostrar": "spoiler, no es la que mejor corta.",
+   "decir": "Spoiler, no es la que mejor corta."
+  },
+  {
+   "mostrar": "entonces la primera no está perdiendo por los cortes.",
+   "decir": "Entonces la primera no está perdiendo por los cortes."
+  },
+  {
+   "mostrar": "simplemente está perdiendo",
+   "decir": "Simplemente está perdiendo"
+  },
+  {
+   "mostrar": "por aparecer más abajo en Google.",
+   "decir": "por aparecer más abajo en Google."
+  },
+  {
+   "mostrar": "entonces si tenés una peluquería",
+   "decir": "Entonces, si tenés una peluquería"
+  },
+  {
+   "mostrar": "que tiene ese problema,",
+   "decir": "que tiene ese problema,"
+  },
+  {
+   "mostrar": "lo único que necesitás es esto.",
+   "decir": "lo único que necesitás es esto."
+  },
+  {
+   "mostrar": "es una tarjetita que vos dejás",
+   "decir": "Es una tarjetita que vos dejás"
+  },
+  {
+   "mostrar": "en el mostrador o en cada espejo",
+   "decir": "en el mostrador o en cada espejo,"
+  },
+  {
+   "mostrar": "y el cliente solo acercando el celular",
+   "decir": "y el cliente, solo acercando el celular,"
+  },
+  {
+   "mostrar": "ya lo redirige a dejar una reseña.",
+   "decir": "ya lo redirige a dejar una reseña."
+  },
+  {
+   "mostrar": "es algo tan sencillo y tan barato",
+   "decir": "Es algo tan sencillo y tan barato"
+  },
+  {
+   "mostrar": "que te puede cambiar el negocio.",
+   "decir": "que te puede cambiar el negocio."
+  },
+  {
+   "mostrar": "Comentá NFC y te paso los precios.",
+   "decir": "Comentá ene efe ce y te paso los precios."
+  }
+ ]
+}

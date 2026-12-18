@@ -1,0 +1,70 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "29.000",
+   "veintinueve mil"
+  ],
+  [
+   "7.000",
+   "siete mil"
+  ],
+  [
+   "50.000",
+   "cincuenta mil"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "290.000",
+   "doscientos noventa mil"
+  ],
+  [
+   "GUÍA",
+   "guía"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "¿Querés aprender a fabricar estas placas NFC?",
+   "decir": "¿Querés aprender a fabricar estas placas NFC?"
+  },
+  {
+   "mostrar": "Yo te enseño cómo, acá en Argentina.",
+   "decir": "Yo te enseño cómo, acá en Argentina."
+  },
+  {
+   "mostrar": "Te doy mi sistema, mis diseños y dónde comprar cada cosa, así arrancás.",
+   "decir": "Te doy mi sistema, mis diseños y dónde comprar cada cosa, así arrancás."
+  },
+  {
+   "mostrar": "Cada placa la vendo a 29.000 pesos y hacerla te cuesta menos de 7.000.",
+   "decir": "Cada placa la vendo a veintinueve mil pesos, y hacerla te cuesta menos de siete mil."
+  },
+  {
+   "mostrar": "Arrancás con unos 50.000 y te regalo los QR de tus primeras 10.",
+   "decir": "Arrancás con unos cincuenta mil, y te regalo los QR de tus primeras diez."
+  },
+  {
+   "mostrar": "Si las vendés, son 290.000 pesos.",
+   "decir": "Si las vendés, son doscientos noventa mil pesos."
+  },
+  {
+   "mostrar": "Las programás desde el celu y le mostrás al dueño cuántas veces la usaron sus clientes, así te vuelve a comprar.",
+   "decir": "Las programás desde el celu, y le mostrás al dueño cuántas veces la usaron sus clientes, así te vuelve a comprar."
+  },
+  {
+   "mostrar": "La guía la recibís al instante. Comentá GUÍA y te paso el link.",
+   "decir": "La guía la recibís al instante. Comentá guía, y te paso el link."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "igual": [
+  [
+   "5",
+   "cinco"
+  ],
+  [
+   "0",
+   "cero"
+  ],
+  [
+   "2",
+   "dos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "dos restaurantes. misma cuadra.",
+   "decir": "Dos restaurantes. Misma cuadra."
+  },
+  {
+   "mostrar": "misma comida. mismos precios.",
+   "decir": "Misma comida. Mismos precios."
+  },
+  {
+   "mostrar": "solo uno está siempre lleno.",
+   "decir": "Pero solo uno está siempre lleno."
+  },
+  {
+   "mostrar": "¿por qué?",
+   "decir": "¿Por qué?"
+  },
+  {
+   "mostrar": "tiene una tarjeta NFC de reseñas de Google.",
+   "decir": "Tiene una tarjeta NFC de reseñas de Google."
+  },
+  {
+   "mostrar": "busca dónde comer en Google.",
+   "decir": "Cuando alguien busca dónde comer en Google,"
+  },
+  {
+   "mostrar": "es el que aparece más arriba.",
+   "decir": "lo encuentra porque es el que aparece más arriba."
+  },
+  {
+   "mostrar": "tiene más reseñas y mejor valoración.",
+   "decir": "Es el que tiene más reseñas y mejor valoración."
+  },
+  {
+   "mostrar": "¿cómo las junta?",
+   "decir": "¿Cómo las junta?"
+  },
+  {
+   "mostrar": "cuando un cliente paga le piden la reseña.",
+   "decir": "Cuando un cliente paga, le piden la reseña."
+  },
+  {
+   "mostrar": "¿y cómo la deja?",
+   "decir": "¿Y cómo la deja?"
+  },
+  {
+   "mostrar": "apoya el celular en la tarjeta",
+   "decir": "Solo apoya el celular en la tarjeta"
+  },
+  {
+   "mostrar": "se le abre para dejar la reseña.",
+   "decir": "y se le abre para dejar la reseña."
+  },
+  {
+   "mostrar": "5 segundos.",
+   "decir": "Cinco segundos."
+  },
+  {
+   "mostrar": "0 esfuerzo para el cliente.",
+   "decir": "Cero esfuerzo para el cliente."
+  },
+  {
+   "mostrar": "infinitos beneficios para el negocio.",
+   "decir": "Infinitos beneficios para el negocio."
+  },
+  {
+   "mostrar": "¿y el otro?",
+   "decir": "¿Y el otro?"
+  },
+  {
+   "mostrar": "sus clientes se van contentos",
+   "decir": "Sus clientes se van contentos"
+  },
+  {
+   "mostrar": "y nadie le deja la reseña.",
+   "decir": "y nadie le deja la reseña."
+  },
+  {
+   "mostrar": "Coloz NFC",
+   "decir": "Cóloz NFC."
+  },
+  {
+   "mostrar": "cada negocio de tu ciudad quiere ser el Resto 2.",
+   "decir": "Cada negocio de tu ciudad quiere ser el Resto dos."
+  },
+  {
+   "mostrar": "y en tu país todavía no explotó.",
+   "decir": "Y en tu país esto todavía no explotó."
+  },
+  {
+   "mostrar": "Tocá el botón de abajo y te enseño a fabricarlas.",
+   "decir": "Tocá el botón de abajo y te enseño a fabricarlas."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "igual": [
+  ["5", "cinco"],
+  ["47", "cuarenta y siete"],
+  ["43", "cuarenta y tres"],
+  ["2,6", "dos coma seis"],
+  ["ROAS", "roas"]
+ ],
+ "notas": [
+  {"mostrar": "Día 5 de 47. Y hoy te cuento qué pasó cuando prendí la campaña.", "decir": "Día cinco de cuarenta y siete. Y hoy te cuento qué pasó cuando prendí la campaña."},
+  {"mostrar": "La prendí, y la web se empezó a llenar de visitas de todo el país.", "decir": "La prendí, y la web se empezó a llenar de visitas de todo el país."},
+  {"mostrar": "Mirando qué hacía cada uno, me di cuenta de dos cosas que frenaban la compra. El envío, y que el botón de comprar quedaba escondido.", "decir": "Mirando qué hacía cada uno, me di cuenta de dos cosas que frenaban la compra. El envío, y que el botón de comprar quedaba escondido."},
+  {"mostrar": "Así que hice el envío gratis, y dejé el botón siempre a la vista.", "decir": "Así que hice el envío gratis, y dejé el botón siempre a la vista."},
+  {"mostrar": "Y empezaron a llegar pedidos de locales que nunca había visto.", "decir": "Y empezaron a llegar pedidos de locales que nunca había visto."},
+  {"mostrar": "La campaña cerró con un ROAS de 2,6. O sea, por cada peso que puse en anuncios, vendí 2,6.", "decir": "La campaña cerró con un roas de dos coma seis. O sea, por cada peso que puse en anuncios, vendí dos coma seis."},
+  {"mostrar": "Ah, y si ves que bajó la plata, es porque tuve que pagar el monotributo.", "decir": "Ah, y si ves que bajó la plata, es porque tuve que pagar el monotributo."},
+  {"mostrar": "Mañana te cuento qué pasó cuando un video mío explotó.", "decir": "Mañana te cuento qué pasó cuando un video mío explotó."},
+  {"mostrar": "Me quedan 43 días. ¿Llego o no llego?", "decir": "Me quedan cuarenta y tres días. ¿Llego o no llego?"}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "igual": [
+  ["4", "cuatro"],
+  ["47", "cuarenta y siete"],
+  ["44", "cuarenta y cuatro"]
+ ],
+ "notas": [
+  {"mostrar": "Día 4 de 47. Y hoy te cuento cómo empecé a vender sin salir de mi cuarto.", "decir": "Día cuatro de cuarenta y siete. Y hoy te cuento cómo empecé a vender sin salir de mi cuarto."},
+  {"mostrar": "Caminando llegaba hasta mi barrio. Pero en el resto del país hay miles de negocios que también necesitan reseñas.", "decir": "Caminando llegaba hasta mi barrio. Pero en el resto del país hay miles de negocios que también necesitan reseñas."},
+  {"mostrar": "Así que desde mi cuarto me armé una web, para que me puedan comprar de cualquier provincia.", "decir": "Así que desde mi cuarto me armé una web, para que me puedan comprar de cualquier provincia."},
+  {"mostrar": "Con envío gratis, y que la tarjeta le llegue a su local en menos de cinco días.", "decir": "Con envío gratis, y que la tarjeta le llegue a su local en menos de cinco días."},
+  {"mostrar": "Pero la web sola no alcanza. Si nadie la conoce, nadie entra.", "decir": "Pero la web sola no alcanza. Si nadie la conoce, nadie entra."},
+  {"mostrar": "Entonces tuve que crear una campaña de anuncios en Meta, para que la gente me empiece a ver.", "decir": "Entonces tuve que crear una campaña de anuncios en Meta, para que la gente me empiece a ver."},
+  {"mostrar": "Y para lanzarla, primero tuve que armar un par de creativos, los videos que te aparecen como publicidad.", "decir": "Y para lanzarla, primero tuve que armar un par de creativos, los videos que te aparecen como publicidad."},
+  {"mostrar": "Mañana te cuento qué pasó cuando la prendí.", "decir": "Mañana te cuento qué pasó cuando la prendí."},
+  {"mostrar": "Me quedan 44 días. ¿Llego o no llego?", "decir": "Me quedan cuarenta y cuatro días. ¿Llego o no llego?"}
+ ]
+}

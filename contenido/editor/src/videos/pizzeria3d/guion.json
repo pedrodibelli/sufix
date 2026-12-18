@@ -1,0 +1,118 @@
+{
+ "igual": [
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "800",
+   "ochocientas"
+  ],
+  [
+   "NFC",
+   "ene efe ce"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "imaginate dos pizzerías en la misma cuadra.",
+   "decir": "Imaginate dos pizzerías en la misma cuadra."
+  },
+  {
+   "mostrar": "adivinen cuál vende más.",
+   "decir": "Adivinen cuál vende más."
+  },
+  {
+   "mostrar": "la primera, pizza a la piedra con masa casera.",
+   "decir": "La primera, pizza a la piedra con masa casera."
+  },
+  {
+   "mostrar": "riquísima, espectacular",
+   "decir": "Riquísima, espectacular,"
+  },
+  {
+   "mostrar": "y solo 27 reseñas en Google.",
+   "decir": "y solo veintisiete reseñas en Google."
+  },
+  {
+   "mostrar": "y la segunda, pizza normal",
+   "decir": "Y la segunda, pizza normal"
+  },
+  {
+   "mostrar": "y 800 reseñas.",
+   "decir": "y ochocientas reseñas."
+  },
+  {
+   "mostrar": "llega alguien que no es del barrio.",
+   "decir": "Llega alguien que no es del barrio."
+  },
+  {
+   "mostrar": "busca pizzería en Google.",
+   "decir": "Busca pizzería en Google."
+  },
+  {
+   "mostrar": "¿cuál le aparece primero?",
+   "decir": "¿Cuál le aparece primero?"
+  },
+  {
+   "mostrar": "¿cuál le da más confianza?",
+   "decir": "¿Cuál le da más confianza?"
+  },
+  {
+   "mostrar": "spoiler, no es la que hace la mejor pizza.",
+   "decir": "Spoiler, no es la que hace la mejor pizza."
+  },
+  {
+   "mostrar": "entonces la primera no está perdiendo por la pizza.",
+   "decir": "Entonces la primera no está perdiendo por la pizza."
+  },
+  {
+   "mostrar": "simplemente está perdiendo",
+   "decir": "Simplemente está perdiendo"
+  },
+  {
+   "mostrar": "por aparecer más abajo en Google.",
+   "decir": "por aparecer más abajo en Google."
+  },
+  {
+   "mostrar": "entonces si tenés una pizzería",
+   "decir": "Entonces, si tenés una pizzería"
+  },
+  {
+   "mostrar": "que tiene ese problema,",
+   "decir": "que tiene ese problema,"
+  },
+  {
+   "mostrar": "lo único que necesitás es esto.",
+   "decir": "lo único que necesitás es esto."
+  },
+  {
+   "mostrar": "es una tarjetita que vos dejás",
+   "decir": "Es una tarjetita que vos dejás"
+  },
+  {
+   "mostrar": "en el mostrador o en las mesas",
+   "decir": "en el mostrador o en las mesas,"
+  },
+  {
+   "mostrar": "y el cliente solo acercando el celular",
+   "decir": "y el cliente, solo acercando el celular,"
+  },
+  {
+   "mostrar": "ya lo redirige a dejar una reseña.",
+   "decir": "ya lo redirige a dejar una reseña."
+  },
+  {
+   "mostrar": "es algo tan sencillo y tan barato",
+   "decir": "Es algo tan sencillo y tan barato"
+  },
+  {
+   "mostrar": "que te puede cambiar el negocio.",
+   "decir": "que te puede cambiar el negocio."
+  },
+  {
+   "mostrar": "Comentá NFC y te paso los precios.",
+   "decir": "Comentá ene efe ce y te paso los precios."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "ene efe ce"
+  ],
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "50",
+   "cincuenta"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Esto es lo que te llega cuando me comprás placas para revender.",
+   "decir": "Esto es lo que te llega cuando me comprás placas para revender."
+  },
+  {
+   "mostrar": "Las armo yo en mi escritorio, y antes de mandarlas pruebo cada chip, una por una.",
+   "decir": "Las armo yo en mi escritorio, y antes de mandarlas pruebo cada chip, una por una."
+  },
+  {
+   "mostrar": "Te llegan ya programadas, así que no tenés que instalar nada ni saber nada de NFC.",
+   "decir": "Te llegan ya programadas, así que no tenés que instalar nada ni saber nada de ene efe ce."
+  },
+  {
+   "mostrar": "Cuando le vendés una a un negocio, escaneás el QR con tu celular, buscás el local y la activás.",
+   "decir": "Cuando le vendés una a un negocio, escaneás el cu erre con tu celular, buscás el local y la activás."
+  },
+  {
+   "mostrar": "Desde ese momento, cada cliente que apoya el celu o escanea el QR cae directo en la reseña de ese negocio.",
+   "decir": "Desde ese momento, cada cliente que apoya el celu o escanea el cu erre cae directo en la reseña de ese negocio."
+  },
+  {
+   "mostrar": "Y en tu panel ves cuántas reseñas le sumó a cada local.",
+   "decir": "Y en tu panel ves cuántas reseñas le sumó a cada local."
+  },
+  {
+   "mostrar": "A un bodegón que la tiene en sus mesas le sumó 87 reseñas en un mes.",
+   "decir": "A un bodegón que la tiene en sus mesas le sumó ochenta y siete reseñas en un mes."
+  },
+  {
+   "mostrar": "Con ese número en la mano, venderle al local de al lado es mucho más fácil.",
+   "decir": "Con ese número en la mano, venderle al local de al lado es mucho más fácil."
+  },
+  {
+   "mostrar": "Tengo precios mayoristas. Tocá el botón de acá abajo y te cuento todo.",
+   "decir": "Tengo precios mayoristas. Tocá el botón de acá abajo y te cuento todo."
+  }
+ ]
+}

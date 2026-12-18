@@ -1,0 +1,35 @@
+{
+ "igual": [
+  ["NFC", "ene efe ce"],
+  ["PVC", "pe ve ce"],
+  ["QR", "cu erre"],
+  ["3", "tres"]
+ ],
+ "notas": [
+  {"mostrar": "esta placa no tiene batería.", "decir": "Esta placa no tiene batería."},
+  {"mostrar": "ni cables, ni nada.", "decir": "Ni cables, ni nada."},
+  {"mostrar": "y aun así, apoyás el celular y te abre Google.", "decir": "Y aun así, apoyás el celular y te abre Google."},
+  {"mostrar": "¿cómo puede ser?", "decir": "¿Cómo puede ser?"},
+  {"mostrar": "mirá.", "decir": "Mirá."},
+  {"mostrar": "adelante tiene el diseño impreso en vinilo.", "decir": "Adelante tiene el diseño impreso en vinilo."},
+  {"mostrar": "atrás, 3 milímetros de PVC.", "decir": "Atrás, tres milímetros de pe ve ce."},
+  {"mostrar": "y escondido, esto.", "decir": "Y escondido, esto."},
+  {"mostrar": "un chip NFC con su antena.", "decir": "Un chip ene efe ce con su antena."},
+  {"mostrar": "cuando acercás el celular,", "decir": "Cuando acercás el celular,"},
+  {"mostrar": "genera un campo magnético.", "decir": "genera un campo magnético."},
+  {"mostrar": "la antena lo agarra,", "decir": "La antena lo agarra,"},
+  {"mostrar": "y con esa energía el chip se prende.", "decir": "y con esa energía el chip se prende."},
+  {"mostrar": "le manda al celular una dirección web", "decir": "Le manda al celular una dirección web,"},
+  {"mostrar": "y el celular la abre.", "decir": "y el celular la abre."},
+  {"mostrar": "todo en un toque.", "decir": "Todo en un toque."},
+  {"mostrar": "y si tu celular no tiene NFC,", "decir": "Y si tu celular no tiene ene efe ce,"},
+  {"mostrar": "escaneás el QR, que lleva al mismo lugar.", "decir": "escaneás el cu erre, que lleva al mismo lugar."},
+  {"mostrar": "pero las mías tienen un truco más.", "decir": "Pero las mías tienen un truco más."},
+  {"mostrar": "esa dirección no va directo a Google.", "decir": "Esa dirección no va directo a Google."},
+  {"mostrar": "pasa primero por mi sistema,", "decir": "Pasa primero por mi sistema,"},
+  {"mostrar": "que cuenta cada vez que alguien la usa.", "decir": "que cuenta cada vez que alguien la usa."},
+  {"mostrar": "y si el dueño quiere que lleve a su Instagram,", "decir": "Y si el dueño quiere que lleve a su Instagram,"},
+  {"mostrar": "lo cambia desde el celular, sin tocar la placa.", "decir": "lo cambia desde el celular, sin tocar la placa."},
+  {"mostrar": "Comentá NFC y te cuento cómo.", "decir": "Comentá ene efe ce y te cuento cómo."}
+ ]
+}

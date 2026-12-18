@@ -1,0 +1,17 @@
+{
+ "igual": [
+  ["QR", "cu erre"],
+  ["30,", "treinta,"],
+  ["60", "sesenta"],
+  ["90", "noventa"]
+ ],
+ "notas": [
+  {"mostrar": "¿cuántos clientes se van y no dejan reseña?", "decir": "¿Cuántos clientes se van y no dejan reseña?"},
+  {"mostrar": "con Coloz, tu cliente acerca el celular o escanea el QR", "decir": "Con Coloz, tu cliente acerca el celular o escanea el cu erre"},
+  {"mostrar": "y te deja la reseña en Google en segundos.", "decir": "y te deja la reseña en Google en segundos."},
+  {"mostrar": "pago único y sin suscripción.", "decir": "Pago único y sin suscripción."},
+  {"mostrar": "también te muestro cuántas reseñas sumó tu negocio", "decir": "También te muestro cuántas reseñas sumó tu negocio"},
+  {"mostrar": "a los 30, 60 y 90 días, gratis.", "decir": "a los treinta, sesenta y noventa días, gratis."},
+  {"mostrar": "como para que veas que funciona.", "decir": "Como para que veas que funciona."}
+ ]
+}

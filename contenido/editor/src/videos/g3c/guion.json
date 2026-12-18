@@ -1,0 +1,62 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "700",
+   "setecientos"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "1.000",
+   "mil"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Mi guía para fabricar y vender tarjetas NFC cuesta 1.000 dólares. Mirá todo lo que incluye.",
+   "decir": "Mi guía para fabricar y vender tarjetas NFC cuesta mil dólares. Mirá todo lo que incluye."
+  },
+  {
+   "mostrar": "En mi primer mes vendiendo estas tarjetas hice más de 700 dólares.",
+   "decir": "En mi primer mes vendiendo estas tarjetas hice más de setecientos dólares."
+  },
+  {
+   "mostrar": "Los negocios las quieren porque sus clientes les dejan la reseña en Google en segundos.",
+   "decir": "Los negocios las quieren porque sus clientes les dejan la reseña en Google en segundos."
+  },
+  {
+   "mostrar": "Me escriben de toda Latinoamérica para que se las mande, pero desde Argentina el envío es carísimo.",
+   "decir": "Me escriben de toda Latinoamérica para que se las mande, pero desde Argentina el envío es carísimo."
+  },
+  {
+   "mostrar": "Así que armé una guía con todo lo que hago yo, paso a paso, de cero hasta tu primera venta.",
+   "decir": "Así que armé una guía con todo lo que hago yo, paso a paso, de cero hasta tu primera venta."
+  },
+  {
+   "mostrar": "Es un nicho en tendencia, y en tu país todavía no explotó. Salí a venderlas por tu zona antes de que explote.",
+   "decir": "Es un nicho en tendencia, y en tu país todavía no explotó. Salí a venderlas por tu zona antes de que explote."
+  },
+  {
+   "mostrar": "No, mentira. No vale 1.000 dólares, ni loco. Vale 27. Con una sola tarjeta que vendas, ya la pagaste.",
+   "decir": "No, mentira. No vale mil dólares, ni loco. Vale veintisiete. Con una sola tarjeta que vendas, ya la pagaste."
+  },
+  {
+   "mostrar": "Trae 10 QR de regalo. Tocá el botón de acá abajo.",
+   "decir": "Trae diez QR de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}

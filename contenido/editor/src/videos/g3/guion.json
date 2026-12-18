@@ -1,0 +1,54 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "700",
+   "setecientos"
+  ],
+  [
+   "10",
+   "diez"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Por 27 dólares te enseño a fabricar y vender estas tarjetas NFC.",
+   "decir": "Por veintisiete dólares te enseño a fabricar y vender estas tarjetas NFC."
+  },
+  {
+   "mostrar": "Yo empecé en Argentina, y en mi primer mes vendí más de 700 dólares.",
+   "decir": "Yo empecé en Argentina, y en mi primer mes vendí más de setecientos dólares."
+  },
+  {
+   "mostrar": "Los negocios las quieren porque sus clientes les dejan la reseña en Google en segundos.",
+   "decir": "Los negocios las quieren porque sus clientes les dejan la reseña en Google en segundos."
+  },
+  {
+   "mostrar": "Me escriben de toda Latinoamérica para que se las mande, pero el envío es carísimo.",
+   "decir": "Me escriben de toda Latinoamérica para que se las mande, pero el envío es carísimo."
+  },
+  {
+   "mostrar": "Así que te enseño a fabricarlas en tu país, con todo lo que hago yo.",
+   "decir": "Así que te enseño a fabricarlas en tu país, con todo lo que hago yo."
+  },
+  {
+   "mostrar": "Es un nicho en tendencia, y en tu país todavía no explotó. Con una sola tarjeta que vendas, ya pagaste la guía.",
+   "decir": "Es un nicho en tendencia, y en tu país todavía no explotó. Con una sola tarjeta que vendas, ya pagaste la guía."
+  },
+  {
+   "mostrar": "Salí a venderlas por tu zona antes de que explote. Trae 10 QR de regalo. Tocá el botón de acá abajo.",
+   "decir": "Salí a venderlas por tu zona antes de que explote. Trae diez QR de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "igual": [
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "2",
+   "dos"
+  ],
+  [
+   "553",
+   "quinientas cincuenta y tres"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "640",
+   "seiscientas cuarenta"
+  ],
+  [
+   "60",
+   "sesenta"
+  ],
+  [
+   "90",
+   "noventa"
+  ],
+  [
+   "NFC",
+   "ene efe ce"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "este bodegón sumó 87 reseñas en un mes.",
+   "decir": "Este bodegón sumó ochenta y siete reseñas en un mes."
+  },
+  {
+   "mostrar": "se llama La Casa del Pueblo.",
+   "decir": "Se llama La Casa del Pueblo."
+  },
+  {
+   "mostrar": "el 2 de octubre le instalé las placas.",
+   "decir": "El dos de octubre le instalé las placas."
+  },
+  {
+   "mostrar": "ese día tenía 553 reseñas en Google.",
+   "decir": "Ese día tenía quinientas cincuenta y tres reseñas en Google."
+  },
+  {
+   "mostrar": "el 30 de octubre lo volví a medir.",
+   "decir": "El treinta de octubre lo volví a medir."
+  },
+  {
+   "mostrar": "640.",
+   "decir": "Seiscientas cuarenta."
+  },
+  {
+   "mostrar": "87 reseñas nuevas en menos de un mes.",
+   "decir": "Ochenta y siete reseñas nuevas en menos de un mes."
+  },
+  {
+   "mostrar": "casi todos venden la placa y desaparecen.",
+   "decir": "Casi todos venden la placa y desaparecen."
+  },
+  {
+   "mostrar": "yo vuelvo a medir a los 30, 60 y 90 días",
+   "decir": "Yo vuelvo a medir a los treinta, sesenta y noventa días"
+  },
+  {
+   "mostrar": "y te muestro los números.",
+   "decir": "y te muestro los números."
+  },
+  {
+   "mostrar": "así sabés si te sirve.",
+   "decir": "Así sabés si te sirve."
+  },
+  {
+   "mostrar": "si tenés un local, comentá NFC y te cuento cómo.",
+   "decir": "Si tenés un local, comentá ene efe ce y te cuento cómo."
+  }
+ ]
+}

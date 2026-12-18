@@ -1,0 +1,19 @@
+{
+ "igual": [["NFC", "NFC"], ["QR", "QR"], ["6", "seis"], ["27", "veintisiete"]],
+ "notas": [
+  {"mostrar": "Si sabés mandar un WhatsApp, sabés hacer esto.", "decir": "Si sabés mandar un WhatsApp, sabés hacer esto."},
+  {"mostrar": "La guía está hecha para alguien que nunca vio un chip.", "decir": "La guía está hecha para alguien que nunca vio un chip."},
+  {"mostrar": "Te lleva de cero a tu primera venta, en 6 pasos.", "decir": "Te lleva de cero a tu primera venta, en seis pasos."},
+  {"mostrar": "Uno, tus primeras tarjetas, hechas en tu casa.", "decir": "Uno, tus primeras tarjetas, hechas en tu casa."},
+  {"mostrar": "Dos, las activás con el celular, sin programas ni máquinas.", "decir": "Dos, las activás con el celular, sin programas ni máquinas."},
+  {"mostrar": "Tres, tu primera venta, en un negocio de tu barrio, con lo que digo yo en cada local.", "decir": "Tres, tu primera venta, en un negocio de tu barrio, con lo que digo yo en cada local."},
+  {"mostrar": "Cuatro, tu panel, con cuánto se usa cada tarjeta y cuántas reseñas sumó.", "decir": "Cuatro, tu panel, con cuánto se usa cada tarjeta y cuántas reseñas sumó."},
+  {"mostrar": "Cinco, clientes que vuelven, con una por mesa, por caja o por sucursal.", "decir": "Cinco, clientes que vuelven, con una por mesa, por caja o por sucursal."},
+  {"mostrar": "Y seis, tu propio negocio, a tu ritmo.", "decir": "Y seis, tu propio negocio, a tu ritmo."},
+  {"mostrar": "¿Por qué ahora? Porque la gente mira las estrellas antes de entrar, y en tu ciudad todavía son nuevas.", "decir": "¿Por qué ahora? Porque la gente mira las estrellas antes de entrar, y en tu ciudad todavía son nuevas."},
+  {"mostrar": "Los materiales se consiguen en cualquier país, y te digo qué pedir exactamente.", "decir": "Los materiales se consiguen en cualquier país, y te digo qué pedir exactamente."},
+  {"mostrar": "No te garantizo ganar plata. Eso depende de que salgas a ofrecerla.", "decir": "No te garantizo ganar plata. Eso depende de que salgas a ofrecerla."},
+  {"mostrar": "Pero la guía cuesta 27 dólares, más o menos lo que cobrás por una sola tarjeta.", "decir": "Pero la guía cuesta veintisiete dólares, más o menos lo que cobrás por una sola tarjeta."},
+  {"mostrar": "Tocá el botón de acá abajo.", "decir": "Tocá el botón de acá abajo."}
+ ]
+}

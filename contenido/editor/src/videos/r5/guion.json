@@ -1,0 +1,74 @@
+{
+ "igual": [
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "20.000",
+   "veinte mil"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "coloznfc.com/revender",
+   "Coloz NFC punto com, barra revender"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "¿Querés sacar una plata extra?",
+   "decir": "¿Querés sacar una plata extra?"
+  },
+  {
+   "mostrar": "Cada una de estas placas te puede dejar hasta 20.000 pesos de ganancia.",
+   "decir": "Cada una de estas placas te puede dejar hasta veinte mil pesos de ganancia."
+  },
+  {
+   "mostrar": "Son placas para reseñas de Google. El cliente apoya el celu o escanea el QR, y deja la reseña en el momento.",
+   "decir": "Son placas para reseñas de Google. El cliente apoya el celu o escanea el QR, y deja la reseña en el momento."
+  },
+  {
+   "mostrar": "Y todo negocio quiere más reseñas, porque así aparece primero en Google.",
+   "decir": "Y todo negocio quiere más reseñas, porque así aparece primero en Google."
+  },
+  {
+   "mostrar": "A un bodegón le sumó 87 en un mes.",
+   "decir": "A un bodegón le sumó ochenta y siete en un mes."
+  },
+  {
+   "mostrar": "Lo mejor es que yo me encargo de todo.",
+   "decir": "Lo mejor es que yo me encargo de todo."
+  },
+  {
+   "mostrar": "Las diseño, las mando a imprimir, les pongo el chip y las pruebo una por una.",
+   "decir": "Las diseño, las mando a imprimir, les pongo el chip y las pruebo una por una."
+  },
+  {
+   "mostrar": "A vos te llegan listas. Las programás desde tu panel en dos segundos, y ahí ves cuántas reseñas suma cada local que le vendiste.",
+   "decir": "A vos te llegan listas. Las programás desde tu panel en dos segundos, y ahí ves cuántas reseñas suma cada local que le vendiste."
+  },
+  {
+   "mostrar": "Te paso una guía para salir a vender, y el envío es gratis.",
+   "decir": "Te paso una guía para salir a vender, y el envío es gratis."
+  },
+  {
+   "mostrar": "Vos solo te enfocás en vender.",
+   "decir": "Vos solo te enfocás en vender."
+  },
+  {
+   "mostrar": "Comprándolas por cantidad, te quedan hasta 20.000 pesos de ganancia por placa.",
+   "decir": "Comprándolas por cantidad, te quedan hasta veinte mil pesos de ganancia por placa."
+  },
+  {
+   "mostrar": "Tocá el botón de acá abajo, entrá a coloznfc.com/revender y mirá los precios mayoristas. Valen hasta el 30 de noviembre.",
+   "decir": "Tocá el botón de acá abajo, entrá a Coloz NFC punto com, barra revender y mirá los precios mayoristas. Valen hasta el treinta de noviembre."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "ene efe ce"
+  ],
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "700",
+   "setecientas"
+  ],
+  [
+   "553",
+   "quinientas cincuenta y tres"
+  ],
+  [
+   "640",
+   "seiscientas cuarenta"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "7",
+   "siete"
+  ],
+  [
+   "25",
+   "veinticinco"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "100",
+   "cien"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "¿Querés aprender a fabricar estas tarjetas NFC desde cero?",
+   "decir": "¿Querés aprender a fabricar estas tarjetas NFC desde cero?"
+  },
+  {
+   "mostrar": "Son las que ves en restaurantes y peluquerías. El cliente acerca el celular o escanea el QR, y deja la reseña en Google en segundos.",
+   "decir": "Son las que ves en restaurantes y peluquerías. El cliente acerca el celular o escanea el QR, y deja la reseña en Google en segundos."
+  },
+  {
+   "mostrar": "Funcionan porque la gente elige adónde ir por las estrellas de Google, y el que tiene más reseñas se lleva los clientes.",
+   "decir": "Funcionan porque la gente elige adónde ir por las estrellas de Google, y el que tiene más reseñas se lleva los clientes."
+  },
+  {
+   "mostrar": "Por eso cada negocio quiere una. Un bodegón donde puse las mías sumó 87 reseñas en un mes.",
+   "decir": "Por eso cada negocio quiere una. Un bodegón donde puse las mías sumó ochenta y siete reseñas en un mes."
+  },
+  {
+   "mostrar": "Yo las fabrico y las vendo, y en mi guía te enseño a hacerlas en tu país, de cero.",
+   "decir": "Yo las fabrico y las vendo, y en mi guía te enseño a hacerlas en tu país, de cero."
+  },
+  {
+   "mostrar": "Trae 10 QR de mi sistema de regalo. Tocá el botón de acá abajo.",
+   "decir": "Trae diez QR de mi sistema de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "igual": [
+  ["NFC", "NFC"],
+  ["QR", "QR"],
+  ["3", "tres"],
+  ["10", "diez"]
+ ],
+ "notas": [
+  {
+   "mostrar": "Día 3 fabricando mis propios carteles NFC, y ahora tengo un problema.",
+   "decir": "Día tres fabricando mis propios carteles NFC, y ahora tengo un problema."
+  },
+  {
+   "mostrar": "Desde que subí los dos primeros, me escriben todos los días.",
+   "decir": "Desde que subí los dos primeros, me escriben todos los días."
+  },
+  {
+   "mostrar": "¿Cómo los hacés? ¿De dónde sacás los chips? ¿Me enseñás?",
+   "decir": "¿Cómo los hacés? ¿De dónde sacás los chips? ¿Me enseñás?"
+  },
+  {
+   "mostrar": "¿Quién me mandó a mostrar cómo los armaba, la concha de mi hermana?",
+   "decir": "¿Quién me mandó a mostrar cómo los armaba, la concha de mi hermana?"
+  },
+  {
+   "mostrar": "Ya no me da la vida para contestarle a todos, boludo, tengo el celular prendido fuego.",
+   "decir": "Ya no me da la vida para contestarle a todos, boludo, tengo el celular prendido fuego."
+  },
+  {
+   "mostrar": "Así que todo lo que fui aprendiendo lo escribí en una guía, para que cualquiera pueda hacer las suyas desde cero, en cualquier país en el que esté.",
+   "decir": "Así que todo lo que fui aprendiendo lo escribí en una guía, para que cualquiera pueda hacer las suyas desde cero, en cualquier país en el que esté."
+  },
+  {
+   "mostrar": "Te paso mis diseños, dónde comprar cada cosa y cómo se las vendés a los negocios.",
+   "decir": "Te paso mis diseños, dónde comprar cada cosa, y cómo se las vendés a los negocios."
+  },
+  {
+   "mostrar": "Y mi sistema, el que te deja cambiarle el link desde el celu y mostrarle al dueño cuántas veces la usaron sus clientes, así te vuelve a comprar.",
+   "decir": "Y mi sistema, el que te deja cambiarle el link desde el celu, y mostrarle al dueño cuántas veces la usaron sus clientes, así te vuelve a comprar."
+  },
+  {
+   "mostrar": "Los materiales se consiguen en cualquier país y las armás desde tu casa, como yo.",
+   "decir": "Los materiales se consiguen en cualquier país, y las armás desde tu casa, como yo."
+  },
+  {
+   "mostrar": "Si en tu ciudad esto todavía no llegó, podés ser el primero.",
+   "decir": "Si en tu ciudad esto todavía no llegó, podés ser el primero."
+  },
+  {
+   "mostrar": "Además te regalo los QR de tus primeras 10, para que salgas a venderlas y veas cómo te va.",
+   "decir": "Además te regalo los QR de tus primeras diez, para que salgas a venderlas, y veas cómo te va."
+  },
+  {
+   "mostrar": "Yo arranqué viendo un video de TikTok, sin saber nada. Vos arrancás con todo servido.",
+   "decir": "Yo arranqué viendo un video de TikTok, sin saber nada. Vos arrancás con todo servido."
+  },
+  {
+   "mostrar": "Así que no me pregunten más, boludos. El link está en mi perfil.",
+   "decir": "Así que no me pregunten más, boludos. El link está en mi perfil."
+  }
+ ]
+}

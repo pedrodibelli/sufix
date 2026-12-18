@@ -1,0 +1,16 @@
+{
+ "igual": [["22", "veintidós"], ["3.000", "tres mil"], ["1", "uno"], ["47", "cuarenta y siete"]],
+ "notas": [
+  {"mostrar": "Mi papá me dio hasta enero.", "decir": "Mi papá me dio hasta enero."},
+  {"mostrar": "Tengo 22 años, voy a la universidad y vivo con mis padres.", "decir": "Tengo veintidós años, voy a la universidad y vivo con mis padres."},
+  {"mostrar": "Él quiere que trabaje mientras estudio, para ganar experiencia.", "decir": "Él quiere que trabaje mientras estudio, para ganar experiencia."},
+  {"mostrar": "Como mis amigos, que ya trabajan todos en una empresa.", "decir": "Como mis amigos, que ya trabajan todos en una empresa."},
+  {"mostrar": "Y yo lo entiendo. Pero quiero otra cosa.", "decir": "Y yo lo entiendo. Pero quiero otra cosa."},
+  {"mostrar": "Quiero vivir de mi negocio. Uno que armé yo solo, desde mi computadora.", "decir": "Quiero vivir de mi negocio. Uno que armé yo solo, desde mi computadora."},
+  {"mostrar": "Mi papá no está tan seguro. Así que hicimos un trato.", "decir": "Mi papá no está tan seguro. Así que hicimos un trato."},
+  {"mostrar": "Tengo hasta enero para ganar 3.000 dólares.", "decir": "Tengo hasta enero para ganar tres mil dólares."},
+  {"mostrar": "Si llego, sigo con lo mío. Si no llego, tengo que salir a buscar trabajo.", "decir": "Si llego, sigo con lo mío. Si no llego, tengo que salir a buscar trabajo."},
+  {"mostrar": "No sé si voy a llegar. Pero lo voy a intentar con todo.", "decir": "No sé si voy a llegar. Pero lo voy a intentar con todo."},
+  {"mostrar": "Este es el día 1 de 47.", "decir": "Este es el día uno de cuarenta y siete."}
+ ]
+}

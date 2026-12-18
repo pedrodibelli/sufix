@@ -1,0 +1,8 @@
+{
+ "igual": [["3.000", "tres mil"], ["46", "cuarenta y seis"]],
+ "notas": [
+  {"mostrar": "Y empecé a hacer anuncios en Instagram.", "decir": "Y empecé a hacer anuncios en Instagram."},
+  {"mostrar": "Y con esto pienso llegar a los 3.000.", "decir": "Y con esto pienso llegar a los tres mil."},
+  {"mostrar": "Me quedan 46 días. ¿Llego o no llego?", "decir": "Me quedan cuarenta y seis días. ¿Llego o no llego?"}
+ ]
+}

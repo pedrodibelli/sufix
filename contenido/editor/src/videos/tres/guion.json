@@ -1,0 +1,21 @@
+{
+ "igual": [
+  ["NFC", "ene efe ce"],
+  ["3", "tres"]
+ ],
+ "notas": [
+  {"mostrar": "¿por qué Google te muestra un local primero y no otro?", "decir": "¿Por qué Google te muestra un local primero y no otro?"},
+  {"mostrar": "según Google, mira 3 cosas.", "decir": "Según Google, mira tres cosas."},
+  {"mostrar": "uno, qué tan bien coincide con lo que buscaste.", "decir": "Uno, qué tan bien coincide con lo que buscaste."},
+  {"mostrar": "dos, qué tan cerca está de vos.", "decir": "Dos, qué tan cerca está de vos."},
+  {"mostrar": "y tres, qué tan conocido es.", "decir": "Y tres, qué tan conocido es."},
+  {"mostrar": "y para eso cuenta las reseñas, cuántas tiene y qué puntaje.", "decir": "Y para eso cuenta las reseñas, cuántas tiene y qué puntaje."},
+  {"mostrar": "la distancia no la podés cambiar.", "decir": "La distancia no la podés cambiar."},
+  {"mostrar": "y Google aclara que no se puede pagar para subir.", "decir": "Y Google aclara que no se puede pagar para subir."},
+  {"mostrar": "lo que sí podés hacer es sumar reseñas de tus clientes.", "decir": "Lo que sí podés hacer es sumar reseñas de tus clientes."},
+  {"mostrar": "y la forma más fácil es esta.", "decir": "Y la forma más fácil es esta."},
+  {"mostrar": "apoyan el celular", "decir": "Apoyan el celular"},
+  {"mostrar": "y ya les abre la reseña de tu local.", "decir": "y ya les abre la reseña de tu local."},
+  {"mostrar": "Comentá NFC y te paso los precios.", "decir": "Comentá ene efe ce y te paso los precios."}
+ ]
+}

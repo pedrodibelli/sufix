@@ -1,0 +1,10 @@
+{
+ "igual": [],
+ "notas": [
+  {"mostrar": "Ningún negocio de mi barrio tenía esta tarjeta. Así que entré a todos, y a cada dueño le decía lo mismo.", "decir": "Ningún negocio de mi barrio tenía esta tarjeta. Así que entré a todos, y a cada dueño le decía lo mismo."},
+  {"mostrar": "¿Cuántos clientes se van contentos sin dejarte una reseña? Casi todos.", "decir": "¿Cuántos clientes se van contentos sin dejarte una reseña? Casi todos."},
+  {"mostrar": "Con esta tarjeta, apoyan el celular y se les abre tu Google para dejarla. Cinco segundos, sin buscar nada.", "decir": "Con esta tarjeta, apoyan el celular y se les abre tu Google para dejarla. Cinco segundos, sin buscar nada."},
+  {"mostrar": "Más reseñas te suben en Google, y el que busca dónde ir entra al que tiene más.", "decir": "Más reseñas te suben en Google, y el que busca dónde ir entra al que tiene más."},
+  {"mostrar": "Y no te la dejo y me voy. Anoto cuántas reseñas tenés hoy, y al mes vuelvo a mostrarte cuántas sumaste.", "decir": "Y no te la dejo y me voy. Anoto cuántas reseñas tenés hoy, y al mes vuelvo a mostrarte cuántas sumaste."}
+ ]
+}

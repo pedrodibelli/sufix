@@ -1,0 +1,74 @@
+{
+ "igual": [
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "7",
+   "siete"
+  ],
+  [
+   "25",
+   "veinticinco"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "600",
+   "seiscientos"
+  ],
+  [
+   "1.200",
+   "mil doscientos"
+  ],
+  [
+   "1.800",
+   "mil ochocientos"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "200",
+   "doscientos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Si vendés una de estas tarjetas por día, ganás unos 600 dólares al mes.",
+   "decir": "Si vendés una de estas tarjetas por día, ganás unos seiscientos dólares al mes."
+  },
+  {
+   "mostrar": "Si vendés dos por día, 1.200.",
+   "decir": "Si vendés dos por día, mil doscientos."
+  },
+  {
+   "mostrar": "Si vendés tres, 1.800.",
+   "decir": "Si vendés tres, mil ochocientos."
+  },
+  {
+   "mostrar": "Y todo eso es ganancia, porque hacer una te cuesta menos de 7 dólares, y en tu país se vende a 25 o 30.",
+   "decir": "Y todo eso es ganancia, porque hacer una te cuesta menos de siete dólares, y en tu país se vende a veinticinco o treinta."
+  },
+  {
+   "mostrar": "Cuánto ganás depende de vos.",
+   "decir": "Cuánto ganás depende de vos."
+  },
+  {
+   "mostrar": "Por 27 dólares te enseño a fabricarlas y a venderlas, de cero.",
+   "decir": "Por veintisiete dólares te enseño a fabricarlas y a venderlas, de cero."
+  },
+  {
+   "mostrar": "Y encima trae 10 QR de regalo. Si los vendés, son otros 200 dólares. Comentá GUÍA y te paso el link.",
+   "decir": "Y encima trae diez QR de regalo. Si los vendés, son otros doscientos dólares. Comentá guía y te paso el link."
+  }
+ ]
+}

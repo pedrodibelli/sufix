@@ -1,0 +1,8 @@
+{
+ "igual": [["NFC", "NFC"], ["QR", "QR"]],
+ "notas": [
+  {"mostrar": "Yo arranqué viendo un video de TikTok, sin saber nada. Vos arrancás con todo servido.", "decir": "Yo arranqué viendo un video de TikTok, sin saber nada. Vos arrancás con todo servido."},
+  {"mostrar": "Así que no me pregunten más.", "decir": "Así que no me pregunten más."},
+  {"mostrar": "Nada, mentira, respondo todo lo que quieran. Y el link está en mi perfil.", "decir": "Nada, mentira, respondo todo lo que quieran. Y el link está en mi perfil."}
+ ]
+}

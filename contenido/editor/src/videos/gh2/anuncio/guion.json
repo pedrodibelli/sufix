@@ -1,0 +1,70 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "80",
+   "ochenta"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "100",
+   "cien"
+  ],
+  [
+   "200",
+   "doscientos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "No te las puedo mandar.",
+   "decir": "No te las puedo mandar."
+  },
+  {
+   "mostrar": "Todos los días me escribe gente de otros países que quiere estas tarjetas.",
+   "decir": "Todos los días me escribe gente de otros países que quiere estas tarjetas."
+  },
+  {
+   "mostrar": "Pero el envío sale más caro que la tarjeta.",
+   "decir": "Pero el envío sale más caro que la tarjeta."
+  },
+  {
+   "mostrar": "Así que hice algo mejor. Te enseño a hacerlas vos, como las hago yo en mi escritorio.",
+   "decir": "Así que hice algo mejor. Te enseño a hacerlas vos, como las hago yo en mi escritorio."
+  },
+  {
+   "mostrar": "En Argentina ya vendí más de 100, y en tu país casi nadie las vende todavía.",
+   "decir": "En Argentina ya vendí más de cien, y en tu país casi nadie las vende todavía."
+  },
+  {
+   "mostrar": "La guía te lleva paso a paso, de cero hasta tu primera venta.",
+   "decir": "La guía te lleva paso a paso, de cero hasta tu primera venta."
+  },
+  {
+   "mostrar": "Cuesta 27 dólares, y encima trae 10 QR de regalo.",
+   "decir": "Cuesta veintisiete dólares, y encima trae diez QR de regalo."
+  },
+  {
+   "mostrar": "Si los vendés, son otros 200 dólares.",
+   "decir": "Si los vendés, son otros doscientos dólares."
+  },
+  {
+   "mostrar": "Tocá el botón de acá abajo.",
+   "decir": "Tocá el botón de acá abajo."
+  }
+ ]
+}

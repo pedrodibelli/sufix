@@ -1,0 +1,62 @@
+{
+ "igual": [
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "20.000",
+   "veinte mil"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "50",
+   "cincuenta"
+  ],
+  [
+   "coloznfc.com/revender",
+   "Coloz NFC punto com, barra revender"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Vi esto en TikTok, lo hice yo, y ya vendí más de 50.",
+   "decir": "Vi esto en TikTok, lo hice yo, y ya vendí más de cincuenta."
+  },
+  {
+   "mostrar": "Traerlo de afuera salía carísimo, así que diseñé mi propia placa, busqué una imprenta, conseguí los chips y las armo en mi escritorio.",
+   "decir": "Traerlo de afuera salía carísimo, así que diseñé mi propia placa, busqué una imprenta, conseguí los chips y las armo en mi escritorio."
+  },
+  {
+   "mostrar": "Las empecé a ofrecer en los locales de mi zona, y con mostrarles cómo funciona, me las compraban.",
+   "decir": "Las empecé a ofrecer en los locales de mi zona, y con mostrarles cómo funciona, me las compraban."
+  },
+  {
+   "mostrar": "Porque el cliente apoya el celu, y en un segundo le está dejando la reseña en Google.",
+   "decir": "Porque el cliente apoya el celu, y en un segundo le está dejando la reseña en Google."
+  },
+  {
+   "mostrar": "Ahora se las vendo a gente que las revende en su ciudad, y le pueden sacar hasta 20.000 pesos de margen a cada una.",
+   "decir": "Ahora se las vendo a gente que las revende en su ciudad, y le pueden sacar hasta veinte mil pesos de margen a cada una."
+  },
+  {
+   "mostrar": "Yo me encargo de fabricarlas, programarlas y probarlas.",
+   "decir": "Yo me encargo de fabricarlas, programarlas y probarlas."
+  },
+  {
+   "mostrar": "A vos te llegan listas, las activás desde el panel en dos segundos, y te paso una guía para salir a vender.",
+   "decir": "A vos te llegan listas, las activás desde el panel en dos segundos, y te paso una guía para salir a vender."
+  },
+  {
+   "mostrar": "Mirá los precios mayoristas en coloznfc.com/revender, tocando el botón de acá abajo. Valen hasta el 30 de noviembre.",
+   "decir": "Mirá los precios mayoristas en Coloz NFC punto com, barra revender, tocando el botón de acá abajo. Valen hasta el treinta de noviembre."
+  }
+ ]
+}

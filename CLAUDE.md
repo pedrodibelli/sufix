@@ -5,6 +5,12 @@
 > (que describe el producto y el esquema de datos), sino que lo complementa con el
 > contexto de **propiedad, repos, deploy y credenciales**.
 
+> 🎬 **Videos (desde 2026-11-19): `contenido/`.** Si Pedro pide un video, un guion o algo de TikTok,
+> Instagram o anuncios, se trabaja ahí y se lee `contenido/CLAUDE.md` (no este archivo entero). Es
+> el mismo editor y la misma forma de trabajar que en Coloz NFC. No es parte de la web: `tsconfig`
+> lo excluye, lo pesado no va a GitHub y un push que solo toca `contenido/` no publica
+> (`ignoreCommand` en `vercel.json`). Desde una sesión de videos, commit solo de `contenido/`.
+
 > ⚠️ **Rebranding 2026-08-20: "SolvIT" → "Sufix".** El producto se renombró (competidor
 > `solvitapp.com.ar` ocupando el nombre viejo + investigación de marca sin conflictos
 > para "Sufix"). Se compraron `sufix.com.ar`, `sufix.store`, `sufix.online` y

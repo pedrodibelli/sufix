@@ -1,0 +1,66 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "80",
+   "ochenta"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "100",
+   "cien"
+  ],
+  [
+   "200",
+   "doscientos"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Vi estas tarjetas en un video de TikTok, y traerlas era carísimo.",
+   "decir": "Vi estas tarjetas en un video de TikTok, y traerlas era carísimo."
+  },
+  {
+   "mostrar": "Así que las diseñé yo, y empecé a armarlas en mi escritorio.",
+   "decir": "Así que las diseñé yo, y empecé a armarlas en mi escritorio."
+  },
+  {
+   "mostrar": "Hoy las tienen restaurantes, farmacias y tiendas de ropa en Argentina.",
+   "decir": "Hoy las tienen restaurantes, farmacias y tiendas de ropa en Argentina."
+  },
+  {
+   "mostrar": "Y ahora me escribe gente de toda Latinoamérica que las quiere.",
+   "decir": "Y ahora me escribe gente de toda Latinoamérica que las quiere."
+  },
+  {
+   "mostrar": "Por eso armé una guía, para que hagas lo mismo en tu país, paso a paso.",
+   "decir": "Por eso armé una guía, para que hagas lo mismo en tu país, paso a paso."
+  },
+  {
+   "mostrar": "Cuesta 27 dólares, y encima trae 10 QR de regalo.",
+   "decir": "Cuesta veintisiete dólares, y encima trae diez QR de regalo."
+  },
+  {
+   "mostrar": "Si los vendés, son otros 200 dólares.",
+   "decir": "Si los vendés, son otros doscientos dólares."
+  },
+  {
+   "mostrar": "Comentá GUÍA y te paso el link.",
+   "decir": "Comentá guía y te paso el link."
+  }
+ ]
+}

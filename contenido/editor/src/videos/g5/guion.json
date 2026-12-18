@@ -1,0 +1,62 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "NFC"
+  ],
+  [
+   "QR",
+   "QR"
+  ],
+  [
+   "562",
+   "quinientos sesenta y dos"
+  ],
+  [
+   "700",
+   "setecientos"
+  ],
+  [
+   "27",
+   "veintisiete"
+  ],
+  [
+   "10",
+   "diez"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Una sola empresa de Estados Unidos tiene 562 anuncios prendidos vendiendo esta tarjeta.",
+   "decir": "Una sola empresa de Estados Unidos tiene quinientos sesenta y dos anuncios prendidos vendiendo esta tarjeta."
+  },
+  {
+   "mostrar": "Y nadie paga tanta publicidad si no está vendiendo muchísimo.",
+   "decir": "Y nadie paga tanta publicidad si no está vendiendo muchísimo."
+  },
+  {
+   "mostrar": "Es una tarjeta NFC. El cliente acerca el celular y le deja la reseña en Google al negocio en segundos.",
+   "decir": "Es una tarjeta NFC. El cliente acerca el celular y le deja la reseña en Google al negocio en segundos."
+  },
+  {
+   "mostrar": "Allá ya está en todos lados, pero en Latinoamérica recién está llegando.",
+   "decir": "Allá ya está en todos lados, pero en Latinoamérica recién está llegando."
+  },
+  {
+   "mostrar": "Yo la empecé a vender en Argentina y en mi primer mes hice más de 700 dólares.",
+   "decir": "Yo la empecé a vender en Argentina y en mi primer mes hice más de setecientos dólares."
+  },
+  {
+   "mostrar": "En tu país, el que sale primero se queda con los negocios de su zona.",
+   "decir": "En tu país, el que sale primero se queda con los negocios de su zona."
+  },
+  {
+   "mostrar": "Por 27 dólares te enseño a fabricarlas y a venderlas, paso a paso, y con la primera que vendas ya la pagaste.",
+   "decir": "Por veintisiete dólares te enseño a fabricarlas y a venderlas, paso a paso, y con la primera que vendas ya la pagaste."
+  },
+  {
+   "mostrar": "Trae 10 QR de regalo. Tocá el botón de acá abajo.",
+   "decir": "Trae diez QR de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}

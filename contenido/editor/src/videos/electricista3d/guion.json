@@ -1,0 +1,118 @@
+{
+ "igual": [
+  [
+   "15",
+   "quince"
+  ],
+  [
+   "400",
+   "cuatrocientas"
+  ],
+  [
+   "NFC",
+   "ene efe ce"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "imaginate dos electricistas en el mismo barrio.",
+   "decir": "Imaginate dos electricistas en el mismo barrio."
+  },
+  {
+   "mostrar": "adivinen cuál trabaja más.",
+   "decir": "Adivinen cuál trabaja más."
+  },
+  {
+   "mostrar": "el primero, trabajo prolijo y precios justos.",
+   "decir": "El primero, trabajo prolijo y precios justos."
+  },
+  {
+   "mostrar": "llega puntual y te deja todo impecable,",
+   "decir": "Llega puntual y te deja todo impecable,"
+  },
+  {
+   "mostrar": "y solo 15 reseñas en Google.",
+   "decir": "y solo quince reseñas en Google."
+  },
+  {
+   "mostrar": "y el segundo, trabajo normal",
+   "decir": "Y el segundo, trabajo normal"
+  },
+  {
+   "mostrar": "y 400 reseñas.",
+   "decir": "y cuatrocientas reseñas."
+  },
+  {
+   "mostrar": "a una señora se le corta la luz.",
+   "decir": "A una señora se le corta la luz."
+  },
+  {
+   "mostrar": "busca electricista en Google.",
+   "decir": "Busca electricista en Google."
+  },
+  {
+   "mostrar": "¿cuál le aparece primero?",
+   "decir": "¿Cuál le aparece primero?"
+  },
+  {
+   "mostrar": "¿cuál le da más confianza?",
+   "decir": "¿Cuál le da más confianza?"
+  },
+  {
+   "mostrar": "spoiler, no es el que mejor trabaja.",
+   "decir": "Spoiler, no es el que mejor trabaja."
+  },
+  {
+   "mostrar": "entonces el primero no está perdiendo por su trabajo.",
+   "decir": "Entonces el primero no está perdiendo por su trabajo."
+  },
+  {
+   "mostrar": "simplemente está perdiendo",
+   "decir": "Simplemente está perdiendo"
+  },
+  {
+   "mostrar": "por aparecer más abajo en Google.",
+   "decir": "por aparecer más abajo en Google."
+  },
+  {
+   "mostrar": "entonces si tenés un oficio",
+   "decir": "Entonces, si tenés un oficio"
+  },
+  {
+   "mostrar": "que tiene ese problema,",
+   "decir": "que tiene ese problema,"
+  },
+  {
+   "mostrar": "lo único que necesitás es esto.",
+   "decir": "lo único que necesitás es esto."
+  },
+  {
+   "mostrar": "es una tarjetita que llevás en la billetera",
+   "decir": "Es una tarjetita que llevás en la billetera"
+  },
+  {
+   "mostrar": "y cuando terminás un trabajo se la mostrás al cliente.",
+   "decir": "y cuando terminás un trabajo, se la mostrás al cliente."
+  },
+  {
+   "mostrar": "el cliente solo acercando el celular",
+   "decir": "El cliente, solo acercando el celular,"
+  },
+  {
+   "mostrar": "ya lo redirige a dejar una reseña.",
+   "decir": "ya lo redirige a dejar una reseña."
+  },
+  {
+   "mostrar": "es algo tan sencillo y tan barato",
+   "decir": "Es algo tan sencillo y tan barato"
+  },
+  {
+   "mostrar": "que te puede cambiar el laburo.",
+   "decir": "que te puede cambiar el laburo."
+  },
+  {
+   "mostrar": "Comentá NFC y te cuento cómo.",
+   "decir": "Comentá ene efe ce y te cuento cómo."
+  }
+ ]
+}

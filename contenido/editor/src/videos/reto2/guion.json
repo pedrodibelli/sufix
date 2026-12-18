@@ -1,0 +1,34 @@
+{
+ "igual": [
+  [
+   "2",
+   "dos"
+  ],
+  [
+   "47",
+   "cuarenta y siete"
+  ],
+  [
+   "3.000",
+   "tres mil"
+  ],
+  [
+   "46",
+   "cuarenta y seis"
+  ]
+ ],
+ "notas": [
+  {"mostrar": "Tengo que ganar 3.000 dólares antes de enero. Si no, mi papá me manda a trabajar.", "decir": "Tengo que ganar tres mil dólares antes de enero. Si no, mi papá me manda a trabajar."},
+  {"mostrar": "Día 2 de 47. Y hoy te cuento cómo pienso hacerlo.", "decir": "Día dos de cuarenta y siete. Y hoy te cuento cómo pienso hacerlo."},
+  {"mostrar": "No voy a hacer trading. Tampoco dropshipping.", "decir": "No voy a hacer trading. Tampoco dropshipping."},
+  {"mostrar": "Voy a apostar todo a algo que empecé hace casi dos meses, cuando vi un video. Una tarjeta que tocas con el celular, y te lleva directo a dejarle una reseña a un negocio.", "decir": "Voy a apostar todo a algo que empecé hace casi dos meses, cuando vi un video. Una tarjeta que tocas con el celular, y te lleva directo a dejarle una reseña a un negocio."},
+  {"mostrar": "Miré en los negocios de mi zona. Ninguno la tenía.", "decir": "Miré en los negocios de mi zona. Ninguno la tenía."},
+  {"mostrar": "Y pensé que si nadie la vendía, podía ser yo. Crear mi propia marca, y llenar mi zona.", "decir": "Y pensé que si nadie la vendía, podía ser yo. Crear mi propia marca, y llenar mi zona."},
+  {"mostrar": "Así que la diseñé, y empecé a fabricarlas en mi escritorio.", "decir": "Así que la diseñé, y empecé a fabricarlas en mi escritorio."},
+  {"mostrar": "Salí a ofrecerlas negocio por negocio.", "decir": "Salí a ofrecerlas negocio por negocio."},
+  {"mostrar": "Después armé una web, para vender sin estar ahí.", "decir": "Después armé una web, para vender sin estar ahí."},
+  {"mostrar": "Y empecé a hacer anuncios en Instagram.", "decir": "Y empecé a hacer anuncios en Instagram."},
+  {"mostrar": "Y con esto pienso llegar a los 3.000.", "decir": "Y con esto pienso llegar a los tres mil."},
+  {"mostrar": "Me quedan 46 días. ¿Llego o no llego?", "decir": "Me quedan cuarenta y seis días. ¿Llego o no llego?"}
+ ]
+}

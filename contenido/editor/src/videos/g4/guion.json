@@ -1,0 +1,78 @@
+{
+ "igual": [
+  [
+   "NFC",
+   "ene efe ce"
+  ],
+  [
+   "QR",
+   "cu erre"
+  ],
+  [
+   "87",
+   "ochenta y siete"
+  ],
+  [
+   "700",
+   "setecientas"
+  ],
+  [
+   "553",
+   "quinientas cincuenta y tres"
+  ],
+  [
+   "640",
+   "seiscientas cuarenta"
+  ],
+  [
+   "10",
+   "diez"
+  ],
+  [
+   "7",
+   "siete"
+  ],
+  [
+   "25",
+   "veinticinco"
+  ],
+  [
+   "30",
+   "treinta"
+  ],
+  [
+   "100",
+   "cien"
+  ]
+ ],
+ "notas": [
+  {
+   "mostrar": "Cada negocio de tu ciudad necesita más reseñas en Google.",
+   "decir": "Cada negocio de tu ciudad necesita más reseñas en Google."
+  },
+  {
+   "mostrar": "Los clientes se van contentos y no dejan la reseña, porque buscar el negocio lleva tiempo.",
+   "decir": "Los clientes se van contentos y no dejan la reseña, porque buscar el negocio lleva tiempo."
+  },
+  {
+   "mostrar": "Con esta tarjeta acercan el celular y la dejan en segundos.",
+   "decir": "Con esta tarjeta acercan el celular y la dejan en segundos."
+  },
+  {
+   "mostrar": "Hacerla cuesta menos de 7 dólares, y afuera de Argentina se vende a 25 o 30.",
+   "decir": "Hacerla cuesta menos de siete dólares, y afuera de Argentina se vende a veinticinco o treinta."
+  },
+  {
+   "mostrar": "Y le sirve a cualquiera que tenga clientes. Restaurantes, peluquerías, gimnasios, veterinarias.",
+   "decir": "Y le sirve a cualquiera que tenga clientes. Restaurantes, peluquerías, gimnasios, veterinarias."
+  },
+  {
+   "mostrar": "En mi guía te muestro cómo fabricarlas y venderlas en tu ciudad, de cero.",
+   "decir": "En mi guía te muestro cómo fabricarlas y venderlas en tu ciudad, de cero."
+  },
+  {
+   "mostrar": "Con 10 QR de mi sistema de regalo. Tocá el botón de acá abajo.",
+   "decir": "Con diez QR de mi sistema de regalo. Tocá el botón de acá abajo."
+  }
+ ]
+}
